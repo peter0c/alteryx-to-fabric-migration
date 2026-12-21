@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated pipeline outputs (reproducible by running the scripts)
+outputs/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# OS
+.DS_Store

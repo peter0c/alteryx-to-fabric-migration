@@ -1,0 +1,29 @@
+cost_center_id,cost_center_name,department,division,region,active_flag
+CC1010,Field Marketing - North America,Field Marketing,Commercial,North America,Y
+CC1020,Field Marketing - EMEA,Field Marketing,Commercial,EMEA,Y
+CC1030,Partner Programs - APAC,Partner Programs,Commercial,APAC,Y
+CC1040,Partner Programs - North America,Partner Programs,Commercial,North America,Y
+CC1050,Partner Programs - EMEA,Partner Programs,Commercial,EMEA,N
+CC1060,Sales Operations - EMEA,Sales Operations,Commercial,EMEA,Y
+CC1070,Sales Operations - APAC,Sales Operations,Commercial,APAC,Y
+CC1080,Platform Engineering - APAC,Platform Engineering,Product & Engineering,APAC,Y
+CC1090,Platform Engineering - North America,Platform Engineering,Product & Engineering,North America,Y
+CC1100,Design - Latin America,Design,Product & Engineering,Latin America,Y
+CC1110,Design - APAC,Design,Product & Engineering,APAC,Y
+CC1120,Quality Assurance - EMEA,Quality Assurance,Product & Engineering,EMEA,Y
+CC1130,Quality Assurance - North America,Quality Assurance,Product & Engineering,North America,Y
+CC1140,Quality Assurance - Latin America,Quality Assurance,Product & Engineering,Latin America,Y
+CC1150,Finance - EMEA,Finance,Corporate Services,EMEA,N
+CC1160,Finance - North America,Finance,Corporate Services,North America,Y
+CC1170,People Operations - EMEA,People Operations,Corporate Services,EMEA,Y
+CC1180,People Operations - North America,People Operations,Corporate Services,North America,Y
+CC1190,Facilities - North America,Facilities,Corporate Services,North America,Y
+CC1200,Facilities - EMEA,Facilities,Corporate Services,EMEA,Y
+CC1210,Support Operations - North America,Support Operations,Customer Success,North America,Y
+CC1220,Support Operations - Latin America,Support Operations,Customer Success,Latin America,Y
+CC1230,Support Operations - APAC,Support Operations,Customer Success,APAC,Y
+CC1240,Onboarding - APAC,Onboarding,Customer Success,APAC,Y
+CC1250,Onboarding - North America,Onboarding,Customer Success,North America,Y
+CC1260,Customer Education - APAC,Customer Education,Customer Success,APAC,N
+CC1270,Customer Education - North America,Customer Education,Customer Success,North America,Y
+CC1280,Customer Education - EMEA,Customer Education,Customer Success,EMEA,Y
